@@ -1,13 +1,13 @@
 {
   "name": "Pantalla de glucosa",
-  "version": "0.9.4",
+  "version": "0.9.5",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "firmware-0.9.4.bin",
-        "md5": "a126e7de13b2ea2d669d8af0bd190a64",
-        "summary": "Arco: flecha a la izquierda y variación a la derecha"
+        "path": "firmware-0.9.5.bin",
+        "md5": "dd5d80f102fd7445e5f5b21f8d46b0cb",
+        "summary": "Dos personas: cada una fija en LibreLinkUp, nombre más grande, aviso «sin datos»; arreglo de «Conectando…»"
       }
     }
   ]
