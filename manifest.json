@@ -1,13 +1,13 @@
 {
   "name": "Pantalla de glucosa",
-  "version": "0.9.2",
+  "version": "0.9.3",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "firmware-0.9.2.bin",
-        "md5": "84f18129450deb98f01692426dd8af83",
-        "summary": "La página muestra la versión del programa"
+        "path": "firmware-0.9.3.bin",
+        "md5": "02383fcb566270e208456994627991ce",
+        "summary": "Arco: punto más grande con brillo que late; zona baja roja y alta amarilla"
       }
     }
   ]
