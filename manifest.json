@@ -1,5 +1,14 @@
 {
   "name": "Pantalla de glucosa",
-  "version": "0.0.0",
-  "builds": []
+  "version": "0.9.1",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "ota": {
+        "path": "firmware-0.9.1.bin",
+        "md5": "113603692f22cbbd73fd9d19b4fd1188",
+        "summary": "Prueba de actualización por internet"
+      }
+    }
+  ]
 }
