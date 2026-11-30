@@ -1,13 +1,13 @@
 {
   "name": "Pantalla de glucosa",
-  "version": "0.9.5",
+  "version": "0.9.6",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "firmware-0.9.5.bin",
-        "md5": "dd5d80f102fd7445e5f5b21f8d46b0cb",
-        "summary": "Dos personas: cada una fija en LibreLinkUp, nombre más grande, aviso «sin datos»; arreglo de «Conectando…»"
+        "path": "firmware-0.9.6.bin",
+        "md5": "c4496fc9eb21f64791f525946dcfea51",
+        "summary": "Datos más firmes, aviso de WiFi débil, botón Cambiar de WiFi y arreglo del QR de la red propia"
       }
     }
   ]
