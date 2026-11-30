@@ -1,13 +1,13 @@
 {
   "name": "Pantalla de glucosa",
-  "version": "0.9.6",
+  "version": "0.9.7",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "firmware-0.9.6.bin",
-        "md5": "c4496fc9eb21f64791f525946dcfea51",
-        "summary": "Datos más firmes, aviso de WiFi débil, botón Cambiar de WiFi y arreglo del QR de la red propia"
+        "path": "firmware-0.9.7.bin",
+        "md5": "73a6d8e87cb48840137503236ce133a0",
+        "summary": "Seguridad (https, insulina vieja), sensor de 15 días, fila gris con dato viejo"
       }
     }
   ]
