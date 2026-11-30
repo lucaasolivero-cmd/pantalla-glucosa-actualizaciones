@@ -1,13 +1,13 @@
 {
   "name": "Pantalla de glucosa",
-  "version": "0.9.8",
+  "version": "0.9.9",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "firmware-0.9.8.bin",
-        "md5": "982f440b201db646ba830df7b8d90290",
-        "summary": "Brillo de noche ajustable; «hace X min» más visible que el nombre"
+        "path": "firmware-0.9.9.bin",
+        "md5": "f3ea9fb6d247eadbab5089032bf53402",
+        "summary": "Cambiar de diseño deslizando; elegir ATENCIÓN o mg/dL; ATENCIÓN grande de noche"
       }
     }
   ]
