@@ -1,13 +1,13 @@
 {
   "name": "Pantalla de glucosa",
-  "version": "0.9.7",
+  "version": "0.9.8",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "firmware-0.9.7.bin",
-        "md5": "73a6d8e87cb48840137503236ce133a0",
-        "summary": "Seguridad (https, insulina vieja), sensor de 15 días, fila gris con dato viejo"
+        "path": "firmware-0.9.8.bin",
+        "md5": "982f440b201db646ba830df7b8d90290",
+        "summary": "Brillo de noche ajustable; «hace X min» más visible que el nombre"
       }
     }
   ]
