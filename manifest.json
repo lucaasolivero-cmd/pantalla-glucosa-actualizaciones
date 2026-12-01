@@ -1,13 +1,13 @@
 {
   "name": "Pantalla de glucosa",
-  "version": "0.10.0",
+  "version": "0.10.1",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "firmware-0.10.0.bin",
-        "md5": "59024eabb30a677c80ac3cb61f34e77e",
-        "summary": "Configuración cifrada; número de noche más grande y centrado"
+        "path": "firmware-0.10.1.bin",
+        "md5": "c3f674229fdf58a354942af901ae4913",
+        "summary": "WiFi más claro y confiable, glucosa enseguida al conectar, Cambiar de WiFi en la pantalla"
       }
     }
   ]
