@@ -1,13 +1,13 @@
 {
   "name": "Pantalla de glucosa",
-  "version": "0.9.9",
+  "version": "0.10.0",
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "path": "firmware-0.9.9.bin",
-        "md5": "f3ea9fb6d247eadbab5089032bf53402",
-        "summary": "Cambiar de diseño deslizando; elegir ATENCIÓN o mg/dL; ATENCIÓN grande de noche"
+        "path": "firmware-0.10.0.bin",
+        "md5": "59024eabb30a677c80ac3cb61f34e77e",
+        "summary": "Configuración cifrada; número de noche más grande y centrado"
       }
     }
   ]
